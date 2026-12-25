@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUDA Rust in Practice: Writing GPU Kernels Without Leaving Rust&#x27;s Safety Story Behind</title>
+<meta name="description" content="New book by Andrew White: 32 chapters and 7 appendices on SIMT and tile-based GPU programming in Rust with cuda-oxide and cuTile-rs.">
+<link rel="canonical" href="https://awdemos.github.io/books/posts/cuda-rust-in-practice.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p><a href="../index.html">&larr; Andrew White Books</a></p>
+<h1>Andrew White Books</h1>
+<p>Practical engineering books on Linux, NVIDIA GPUs, CUDA, Rust, inference systems, and Plan 9.</p>
+</div></header>
+<main class="wrap">
+<div class="hero-card">
+<div><img src="../assets/cuda-rust-in-practice-cover.jpg" alt="CUDA Rust in Practice cover"></div>
+<div>
+<span class="badge">Published on Leanpub &middot; Andrew White &middot; NVIDIA Certified Professional</span>
+<h1 class="post-title">CUDA Rust in Practice: Writing GPU Kernels Without Leaving Rust&#x27;s Safety Story Behind</h1>
+<p class="subtitle">New book by Andrew White: 32 chapters and 7 appendices on SIMT and tile-based GPU programming in Rust with cuda-oxide and cuTile-rs.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/cuda-rust-in-practice" rel="noopener">Buy CUDA Rust in Practice on Leanpub</a>
+<a class="btn btn-sample" href="https://leanpub.com/cuda-rust-in-practice" rel="noopener">Download Free Sample</a>
+</div>
+<div class="price-note">$19 minimum &middot; $29 suggested &middot; DRM-free PDF and EPUB &middot; Purchase page: <a href="https://leanpub.com/cuda-rust-in-practice">https://leanpub.com/cuda-rust-in-practice</a></div>
+</div>
+</div>
+<div class="meta-grid"><div class="meta-box"><strong>32 + 7</strong><span>Chapters + Appendices</span></div><div class="meta-box"><strong>PDF + EPUB</strong><span>DRM-free formats</span></div><div class="meta-box"><strong>Free Sample</strong><span>16-page preview</span></div><div class="meta-box"><strong>$19 / $29</strong><span>Minimum / suggested price</span></div></div>
+<p class="hook">GPU kernels are where Rust&#x27;s safety promises get stress-tested the hardest. On the CPU you have ownership, borrowing, and a compiler that catches data races before your code runs. Move that same mental model onto a GPU and suddenly you are juggling thousands of threads, shared memory banks, warp-level divergence, raw device pointers, and launch configurations that can fail silently or race only under load.</p>
+<p class="hook">Most GPU programming material still starts and ends in C++. If you live in Rust and want to write or understand modern GPU kernels, the gap between general Rust documentation and low-level SIMT or tensor-core programming is real.</p>
+<p class="hook"><strong>CUDA Rust in Practice</strong> closes that gap with a 32-chapter, hands-on guide built around <code>cuda-oxide</code> for SIMT kernels and <code>cuTile-rs</code> for tile-level programming, anchored to a specific upstream source revision so the examples you build match what you read.</p>
+<blockquote class="hookbox">Ownership and borrowing do not stop being useful when code moves to a GPU. The real skill is learning which guarantees carry straight over to buffers and streams, and where explicit contracts like disjoint writes and launch bounds have to do the work.</blockquote>
+<h2>Highlights: what you will learn</h2>
+<ul class="highlights">
+<li>A mental model that transfers from Rust to GPU: map ownership, borrowing, and lifetimes onto device buffers, streams, and kernel launch contracts rather than treating GPU code as pure <code>unsafe</code> territory (Chapters 1, 2, and 8).</li>
+<li>SIMT fundamentals with real kernels: threads, blocks, and warps, memory and buffer management, device functions, generics, and closures on device (Chapters 4 through 7).</li>
+<li>Shared memory, warps, and numerical correctness: barriers, warp cooperation, reductions, atomics, disjoint-write reasoning, and systematic testing for floating-point kernels where &#x27;close enough&#x27; can hide a real bug (Chapters 9 through 12).</li>
+<li>Tiling, tensor cores, and tiled GEMM: tensors, partitions, shape systems, elementwise kernels, Softmax fusion, and writing tiled GEMM kernels that actually use tensor cores (Chapters 13 through 16).</li>
+<li>JIT compilation and launch overhead control: specialization, bounds-check placement for tile performance, lazy device operations, stream overlap, and CUDA Graphs (Chapters 17 through 20).</li>
+<li>Neural network building blocks written in Rust: MLP layers, scaled dot-product attention, fused attention with online Softmax, and inference attention with causal masks, grouped-query attention (GQA), and KV caches (Chapters 28 through 31).</li>
+<li>Debugging, profiling, verified kernels, and unsafe audits: find out where performance actually goes, and audit the exact boundaries where Rust&#x27;s safety guarantees hand off to GPU hardware (Chapters 22, 23, 26, and 27).</li>
+<li>Seven practical appendices you will keep open: a command and API field guide, a CUDA C++ to Rust translation guide, exercise solutions with design notes, a troubleshooting guide, glossary, source notes, and full license attributions.</li>
+</ul>
+<h2>Who should read it</h2>
+<p>Rust developers moving into GPU compute, CUDA C++ programmers curious about safer kernel development workflows, and ML systems engineers who want to understand SIMT and tile kernels from first principles rather than treating GPU kernels as black boxes.</p>
+<h2>Get your copy</h2>
+<p>Grab your DRM-free PDF and EPUB directly from the author's page on Leanpub. Every book includes a downloadable free sample so you can read the opening chapters and check the format before buying.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/cuda-rust-in-practice" rel="noopener">Go to purchase page: CUDA Rust in Practice ($19 min)</a>
+</div>
+<p class="price-note">Direct link: <a href="https://leanpub.com/cuda-rust-in-practice">https://leanpub.com/cuda-rust-in-practice</a></p>
+<div class="author-box">
+<strong>About the author</strong>
+<p>Andrew White is an NVIDIA Certified Professional and systems/AI engineer. Explore his books on Linux NVIDIA drivers, CUDA in Rust, vLLM inference, remote encrypted boot recovery, and Plan 9 on <a href="https://awdemos.github.io/books/index.html">Andrew White Books</a>.</p>
+</div>
+<div class="legal">Legal disclaimer: The NVIDIA name is a trademark of NVIDIA Corporation. Rust is a trademark of the Rust Foundation. This independent book is not affiliated with, endorsed by, or sponsored by NVIDIA Corporation or the Rust Foundation, and its content was created for educational purposes. The following content was created for educational purposes. This post was created for educational purposes.</div>
+</main>
+<footer class="site"><div class="wrap">Copyright 2026 Andrew White. All rights reserved. Published with Markdown and HTML sources on <a href="https://github.com/awdemos/books">GitHub</a>.</div></footer>
+</body>
+</html>

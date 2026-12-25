@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vLLM in Production: From a Working Server to a Reliable Inference Platform</title>
+<meta name="description" content="New book by Andrew White: a 25-chapter practitioner guide to deploying, scaling, and operating large language model inference on vLLM.">
+<link rel="canonical" href="https://awdemos.github.io/books/posts/vllm-in-production.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p><a href="../index.html">&larr; Andrew White Books</a></p>
+<h1>Andrew White Books</h1>
+<p>Practical engineering books on Linux, NVIDIA GPUs, CUDA, Rust, inference systems, and Plan 9.</p>
+</div></header>
+<main class="wrap">
+<div class="hero-card">
+<div><img src="../assets/vllm-in-production-cover.jpg" alt="vLLM in Production cover"></div>
+<div>
+<span class="badge">Published on Leanpub &middot; Andrew White &middot; NVIDIA Certified Professional</span>
+<h1 class="post-title">vLLM in Production: From a Working Server to a Reliable Inference Platform</h1>
+<p class="subtitle">New book by Andrew White: a 25-chapter practitioner guide to deploying, scaling, and operating large language model inference on vLLM.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/vllm-in-production" rel="noopener">Buy vLLM in Production on Leanpub</a>
+<a class="btn btn-sample" href="https://leanpub.com/vllm-in-production" rel="noopener">Download Free Sample</a>
+</div>
+<div class="price-note">$19 minimum &middot; $29 suggested &middot; DRM-free PDF and EPUB &middot; Purchase page: <a href="https://leanpub.com/vllm-in-production">https://leanpub.com/vllm-in-production</a></div>
+</div>
+</div>
+<div class="meta-grid"><div class="meta-box"><strong>25</strong><span>Chapters</span></div><div class="meta-box"><strong>PDF + EPUB</strong><span>DRM-free formats</span></div><div class="meta-box"><strong>Free Sample</strong><span>17-page preview</span></div><div class="meta-box"><strong>$19 / $29</strong><span>Minimum / suggested price</span></div></div>
+<p class="hook">Getting vLLM to answer a prompt on your laptop or a single rented GPU takes minutes. Keeping it fast, affordable, and stable while real users hit it with uneven prompt lengths, long conversations, bursty traffic, and strict latency targets is a completely different job.</p>
+<p class="hook">That gap between &#x27;the OpenAI-compatible endpoint returned 200 OK&#x27; and &#x27;we run this service in production without waking people up&#x27; is where most inference deployments struggle. Throughput collapses under KV cache pressure, prefill spikes wreck time-to-first-token for everyone else, and a quantization flag that looked great in a benchmark quietly hurts output quality.</p>
+<p class="hook"><strong>vLLM in Production</strong> by Andrew White is written for that second phase. Across 25 chapters it connects vLLM&#x27;s internal architecture, especially the V1 scheduler and KV cache subsystem, to the deployment, scaling, observability, and incident-response decisions you make on a live cluster.</p>
+<blockquote class="hookbox">In inference serving, every performance number depends on workload shape. A configuration that wins on short isolated prompts can lose badly on long conversations with shared prefixes, which is why reproducible capacity planning matters more than benchmark folklore.</blockquote>
+<h2>Highlights: what you will learn</h2>
+<ul class="highlights">
+<li>How vLLM actually works inside: connect the architecture overview and request lifecycle to the V1 scheduler so you understand why requests queue, batch, and preempt the way they do (Chapters 1, 2, and 7).</li>
+<li>KV cache, PagedAttention, and prefix caching: the memory math that governs maximum concurrency and context length, plus Automatic Prefix Caching for repeated system prompts and multi-turn workloads (Chapter 8).</li>
+<li>Quantization, attention backends, and kernels: evaluate quantization trade-offs honestly and pick attention backends and compilation paths based on your hardware and workload (Chapters 9 and 10).</li>
+<li>Multi-GPU and multi-node parallelism: tensor and pipeline parallelism, cluster deployment with Ray, and verifying cluster resources before you launch a serving fleet (Chapters 11 and 12).</li>
+<li>Advanced serving architectures: prefill-decode disaggregation with KV connectors and speculative decoding, with explicit notes separating reference-checked behavior from hardware-specific benchmarks (Chapters 13 and 14).</li>
+<li>API integration and structured outputs: wire vLLM into applications cleanly and use structured generation and constrained decoding when downstream code needs guaranteed schemas (Chapters 15 and 16).</li>
+<li>Production topology and routing: deployment patterns, the vLLM production stack, and routing strategies that keep tail latency predictable under load (Chapters 17 and 18).</li>
+<li>Capacity planning, observability, and hardening: size GPUs to real traffic rather than guesses, instrument operations with meaningful metrics, secure endpoints, and manage lifecycle changes safely (Chapters 20 through 23).</li>
+<li>Troubleshooting playbook and ready-to-use templates: work through failure analysis with a structured approach, backed by production-readiness checklists, an experiment template, and an incident template in the appendices (Chapter 24, Appendices A to D).</li>
+</ul>
+<h2>Who should read it</h2>
+<p>Platform engineers, ML infrastructure teams, SREs, and technical leads who are moving LLM inference from a prototype endpoint to a production service and need clear mental models for scheduling, KV cache capacity, parallelism, and operational safety.</p>
+<h2>Get your copy</h2>
+<p>Grab your DRM-free PDF and EPUB directly from the author's page on Leanpub. Every book includes a downloadable free sample so you can read the opening chapters and check the format before buying.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/vllm-in-production" rel="noopener">Go to purchase page: vLLM in Production ($19 min)</a>
+</div>
+<p class="price-note">Direct link: <a href="https://leanpub.com/vllm-in-production">https://leanpub.com/vllm-in-production</a></p>
+<div class="author-box">
+<strong>About the author</strong>
+<p>Andrew White is an NVIDIA Certified Professional and systems/AI engineer. Explore his books on Linux NVIDIA drivers, CUDA in Rust, vLLM inference, remote encrypted boot recovery, and Plan 9 on <a href="https://awdemos.github.io/books/index.html">Andrew White Books</a>.</p>
+</div>
+<div class="legal">Legal disclaimer: The NVIDIA name is a trademark of NVIDIA Corporation. This independent book is not affiliated with, endorsed by, or sponsored by NVIDIA Corporation or the vLLM project, and its content was created for educational purposes. The following content was created for educational purposes. This post was created for educational purposes.</div>
+</main>
+<footer class="site"><div class="wrap">Copyright 2026 Andrew White. All rights reserved. Published with Markdown and HTML sources on <a href="https://github.com/awdemos/books">GitHub</a>.</div></footer>
+</body>
+</html>

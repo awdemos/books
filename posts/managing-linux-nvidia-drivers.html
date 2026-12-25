@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Managing Linux NVIDIA Drivers: Taming Black Screens, Secure Boot, and GPU OOMs</title>
+<meta name="description" content="New book by Andrew White: a 25-chapter field guide to Linux NVIDIA drivers, display stacks, power, CUDA, and open-source diagnostic tools.">
+<link rel="canonical" href="https://awdemos.github.io/books/posts/managing-linux-nvidia-drivers.html">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p><a href="../index.html">&larr; Andrew White Books</a></p>
+<h1>Andrew White Books</h1>
+<p>Practical engineering books on Linux, NVIDIA GPUs, CUDA, Rust, inference systems, and Plan 9.</p>
+</div></header>
+<main class="wrap">
+<div class="hero-card">
+<div><img src="../assets/managing-linux-nvidia-drivers-cover.jpg" alt="Managing Linux NVIDIA Drivers cover"></div>
+<div>
+<span class="badge">Published on Leanpub &middot; Andrew White &middot; NVIDIA Certified Professional</span>
+<h1 class="post-title">Managing Linux NVIDIA Drivers: Taming Black Screens, Secure Boot, and GPU OOMs</h1>
+<p class="subtitle">New book by Andrew White: a 25-chapter field guide to Linux NVIDIA drivers, display stacks, power, CUDA, and open-source diagnostic tools.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/managing-linux-nvidia-drivers" rel="noopener">Buy Managing Linux NVIDIA Drivers on Leanpub</a>
+<a class="btn btn-sample" href="https://leanpub.com/managing-linux-nvidia-drivers" rel="noopener">Download Free Sample</a>
+</div>
+<div class="price-note">$19 minimum &middot; $29 suggested &middot; DRM-free PDF and EPUB &middot; Purchase page: <a href="https://leanpub.com/managing-linux-nvidia-drivers">https://leanpub.com/managing-linux-nvidia-drivers</a></div>
+</div>
+</div>
+<div class="meta-grid"><div class="meta-box"><strong>25</strong><span>Chapters</span></div><div class="meta-box"><strong>PDF + EPUB</strong><span>DRM-free formats</span></div><div class="meta-box"><strong>Free Sample</strong><span>Try before buying</span></div><div class="meta-box"><strong>$19 / $29</strong><span>Minimum / suggested price</span></div></div>
+<p class="hook">Few things on a Linux workstation raise your heart rate faster than a black screen right after a kernel update. The machine boots. You can hear the disk spin or ping the host over SSH. But the monitor attached to the GPU shows nothing, <code>nvidia-smi</code> says it cannot communicate with the driver, and a package manager just told you a module rebuilt cleanly even though it never loaded.</p>
+<p class="hook">The frustrating part is that NVIDIA problems on Linux almost never fail at a single layer. A GPU issue can start in PCI enumeration, branch into kernel module provenance, trip over Secure Boot module signing, break at a DRM connector or Wayland compositor boundary, and then show up hours later as an application out-of-memory crash that looks like a driver bug.</p>
+<p class="hook"><strong>Managing Linux NVIDIA Drivers</strong> by Andrew White was written to replace random fix attempts with a repeatable diagnostic sequence. It walks the entire stack from hardware topology and kernel modules up through Wayland, power management, CUDA, containers, AI inference memory pressure, and Xid errors.</p>
+<blockquote class="hookbox">The working stack is a chain: PCI enumeration, kernel module binding, NVML access, CUDA initialization, and framework execution. A good troubleshooting process measures each stage independently instead of blaming the hardware for everything.</blockquote>
+<h2>Highlights: what you will learn</h2>
+<ul class="highlights">
+<li>Know which module actually owns your GPU: read <code>lspci</code> driver bindings versus available kernel modules, inspect <code>/proc/driver/nvidia/gpus</code>, and check vermagic and loaded-versus-on-disk module mismatches (Chapters 1, 3, and 5).</li>
+<li>Proprietary versus open kernel modules and GSP firmware: understand what changes with GSP-based architectures, and how traditional versus immutable/atomic distributions package and deliver drivers (Chapters 3 and 4).</li>
+<li>DKMS, akmods, and Secure Boot MOK survival: why modules fail to load on locked-down kernels, how to inspect Secure Boot state, and how to build custom module signing pipelines that survive kernel upgrades (Chapters 5 and 6).</li>
+<li>HDMI black screens, KMS, DRM connectors, and Wayland: read connector state directly, untangle GBM and EGLStreams assumptions, and debug hybrid multi-GPU desktops and PRIME offload (Chapters 7, 8, and 9).</li>
+<li>Power management without regressions: diagnose Runtime D3 (RTD3), suspend/resume failures, S0ix issues, platform power profiles, and safe clock and power-limit tuning (Chapters 10, 11, and 12).</li>
+<li>Open-source GPU monitors and telemetry: go beyond <code>nvidia-smi</code> with NVML scripting, open-source monitors, and Prometheus metrics so you catch thermal, memory, and throttling problems before users do (Chapters 14 and 15).</li>
+<li>Open-source NVIDIA doctor tools on GitHub: hands-on walkthroughs and audits of community diagnostic projects including <code>UOElliot54/nvidia-gpu-doctor</code>, <code>mzl2233/gpu-doctor</code>, <code>joeynyc/spark-doctor</code>, and <code>karthikrshet/NVIDIA-Agent-Doctor</code>, plus how to sanitize diagnostic reports before sharing logs publicly (Chapters 16 and 17).</li>
+<li>CUDA, containers, Flatpak, and OOM-safe AI inference: manage CUDA stack compatibility, isolate GPU access cleanly, and keep inference workloads from triggering Linux OOM killers and memory-pressure crashes (Chapters 18, 19, and 20).</li>
+<li>Xid error field guide, VFIO passthrough, and real field case studies: decode the Xid errors you actually encounter, triage kernel OOM reports, and work through atomic desktop, eGPU, Secure Boot, and black-screen postmortems (Chapters 22, 23, and 24).</li>
+</ul>
+<h2>Who should read it</h2>
+<p>Linux system administrators, AI/ML engineers running local GPUs, workstation power users tired of reboot roulette after kernel updates, and anyone who has ever stared at a blank HDMI monitor wondering whether the culprit is the cable, the compositor, or a module that never loaded.</p>
+<h2>Get your copy</h2>
+<p>Grab your DRM-free PDF and EPUB directly from the author's page on Leanpub. Every book includes a downloadable free sample so you can read the opening chapters and check the format before buying.</p>
+<div class="cta-row">
+<a class="btn btn-buy" href="https://leanpub.com/managing-linux-nvidia-drivers" rel="noopener">Go to purchase page: Managing Linux NVIDIA Drivers ($19 min)</a>
+</div>
+<p class="price-note">Direct link: <a href="https://leanpub.com/managing-linux-nvidia-drivers">https://leanpub.com/managing-linux-nvidia-drivers</a></p>
+<div class="author-box">
+<strong>About the author</strong>
+<p>Andrew White is an NVIDIA Certified Professional and systems/AI engineer. Explore his books on Linux NVIDIA drivers, CUDA in Rust, vLLM inference, remote encrypted boot recovery, and Plan 9 on <a href="https://awdemos.github.io/books/index.html">Andrew White Books</a>.</p>
+</div>
+<div class="legal">Legal disclaimer: The NVIDIA name is a trademark of NVIDIA Corporation. This is an independent educational publication and is not affiliated with, endorsed by, or sponsored by NVIDIA Corporation. The following content was created for educational purposes. This post was created for educational purposes.</div>
+</main>
+<footer class="site"><div class="wrap">Copyright 2026 Andrew White. All rights reserved. Published with Markdown and HTML sources on <a href="https://github.com/awdemos/books">GitHub</a>.</div></footer>
+</body>
+</html>
