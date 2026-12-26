@@ -4,6 +4,22 @@ Blog and book launch posts for technical books by **Andrew White** (NVIDIA Certi
 
 Live blog: https://awdemos.github.io/books/
 
+## Launch deals
+
+All 5 books together: [Andrew White Systems and AI Engineering Bundle](https://leanpub.com/b/andrew-white-systems-ai-library), $45 minimum, which saves $50 versus the $95 combined per-book minimums.
+
+| Book | Coupon ($15) |
+|---|---|
+| Managing Linux NVIDIA Drivers | https://leanpub.com/managing-linux-nvidia-drivers/c/NV15 |
+| CUDA Rust in Practice | https://leanpub.com/cuda-rust-in-practice/c/CR15 |
+| vLLM in Production | https://leanpub.com/vllm-in-production/c/VLLM15 |
+| Booting the Unreachable | https://leanpub.com/booting-the-unreachable/c/BOOT15 |
+| The Plan 9 and 9front Book | https://leanpub.com/the-plan-9-and-9front-book/c/P915 |
+
+- Author profile: https://leanpub.com/u/andrewwhitezFOqriaaaLwkjR9KYVqPsA
+- Roundup post: https://dev.to/vibe_coding_agency/5-technical-books-for-linux-gpu-and-ai-engineers-launch-deals-inside-4g3k
+- Blog index: https://awdemos.github.io/books/
+
 | Book | Summary | Purchase page | Blog post |
 |---|---|---|---|
 | Managing Linux NVIDIA Drivers | 25 chapters on kernel modules, akmods, Secure Boot MOK, Wayland, power, CUDA, open-source doctor tools, and OOM-safe AI | https://leanpub.com/managing-linux-nvidia-drivers | https://awdemos.github.io/books/posts/managing-linux-nvidia-drivers.html |
