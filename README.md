@@ -1,5 +1,12 @@
 # Andrew White Books
 
+<!-- product-intro-video -->
+<a href="https://github.com/awdemos/books/releases/download/intro-video/awdemos-books-intro.mp4?v=3"><img src="https://github.com/awdemos/books/releases/download/intro-video/awdemos-books-preview.gif?v=3" alt="Technical Books intro video preview (click for full video with sound)" width="100%"></a>
+
+<p align="center"><a href="https://github.com/awdemos/books/releases/download/intro-video/awdemos-books-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/books/releases/download/intro-video/awdemos-books-poster.jpg?v=3">Poster image</a></p>
+<!-- /product-intro-video -->
+
+
 Blog and book launch posts for technical books by **Andrew White** (NVIDIA Certified Professional).
 
 Live blog: https://awdemos.github.io/books/
