@@ -31,3 +31,18 @@ All 5 books together: [Andrew White Systems and AI Engineering Bundle](https://l
 All books are published on Leanpub in DRM-free PDF and EPUB formats at $19 minimum ($29 suggested), with free samples available.
 
 Legal disclaimer: The NVIDIA name is a trademark of NVIDIA Corporation. Content is independent and created for educational purposes.
+
+## Companion repositories
+
+Official public companion repos (code examples, labs, reference configs, and errata) live in their own repositories. New companion material is added there over time. Full book manuscripts and PDFs/EPUBs are not hosted publicly.
+
+| Book | Companion repo |
+|---|---|
+| The Unofficial DGX Spark Workbench | https://github.com/awdemos/the-unofficial-dgx-spark-workbench |
+| Managing Linux NVIDIA Drivers | https://github.com/awdemos/managing-linux-nvidia-drivers |
+| CUDA Rust in Practice | https://github.com/awdemos/cuda-rust-in-practice |
+| vLLM in Production | https://github.com/awdemos/vllm-in-production |
+| Booting the Unreachable | https://github.com/awdemos/booting-the-unreachable |
+| The Plan 9 and 9front Book | https://github.com/awdemos/the-plan-9-and-9front-book |
+| Liber Mandatorum | https://github.com/awdemos/liber-mandatorum |
+| Foundations of Cryptography and Post-Quantum Cryptography | https://github.com/awdemos/foundations-of-cryptography-pqc |
